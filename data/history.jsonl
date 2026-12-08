@@ -342,3 +342,7 @@
 {"carrier":"Overland West Freight Lines","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":91.8,"effective_from":"2026-12-04","effective_to":"","status":"ok","recorded_at":"2026-12-04T21:23:58.1003782Z"}
 {"carrier":"Overland West Freight Lines","service":"LTL, under 10,000 lb","segment":"ltl","percent":58.4,"effective_from":"2026-12-07","effective_to":"","status":"upcoming","recorded_at":"2026-12-04T21:23:58.1003782Z"}
 {"carrier":"Overland West Freight Lines","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":86.2,"effective_from":"2026-12-07","effective_to":"","status":"upcoming","recorded_at":"2026-12-04T21:23:58.1003782Z"}
+{"carrier":"ACE Courier","service":"British Columbia","segment":"ace","percent":39.8,"effective_from":"2026-12-07","effective_to":"","status":"ok","recorded_at":"2026-12-08T02:49:36.5567483Z"}
+{"carrier":"ACE Courier","service":"FTL / Direct Drive","segment":"ace","percent":54.8,"effective_from":"2026-12-07","effective_to":"","status":"ok","recorded_at":"2026-12-08T02:49:36.5567483Z"}
+{"carrier":"Grimshaw Trucking","service":"LTL, under 10,000 lb","segment":"ltl","percent":63.5,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T02:49:36.5567483Z"}
+{"carrier":"Grimshaw Trucking","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":103.9,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T02:49:36.5567483Z"}
