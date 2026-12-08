@@ -346,3 +346,7 @@
 {"carrier":"ACE Courier","service":"FTL / Direct Drive","segment":"ace","percent":54.8,"effective_from":"2026-12-07","effective_to":"","status":"ok","recorded_at":"2026-12-08T02:49:36.5567483Z"}
 {"carrier":"Grimshaw Trucking","service":"LTL, under 10,000 lb","segment":"ltl","percent":63.5,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T02:49:36.5567483Z"}
 {"carrier":"Grimshaw Trucking","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":103.9,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T02:49:36.5567483Z"}
+{"carrier":"Comox Pacific Express","service":"LTL, under 10,000 lb","segment":"ltl","percent":61.4,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T14:17:38.8436259Z"}
+{"carrier":"Comox Pacific Express","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":71.4,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T14:17:38.8436259Z"}
+{"carrier":"Overland West Freight Lines","service":"LTL, under 10,000 lb","segment":"ltl","percent":58.4,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T14:17:38.8436259Z"}
+{"carrier":"Overland West Freight Lines","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":86.2,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T14:17:38.8436259Z"}
