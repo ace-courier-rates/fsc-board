@@ -350,3 +350,7 @@
 {"carrier":"Comox Pacific Express","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":71.4,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T14:17:38.8436259Z"}
 {"carrier":"Overland West Freight Lines","service":"LTL, under 10,000 lb","segment":"ltl","percent":58.4,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T14:17:38.8436259Z"}
 {"carrier":"Overland West Freight Lines","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":86.2,"effective_from":"2026-12-08","effective_to":"","status":"ok","recorded_at":"2026-12-08T14:17:38.8436259Z"}
+{"carrier":"Comox Pacific Express","service":"LTL, under 10,000 lb","segment":"ltl","percent":61.4,"effective_from":"2026-12-09","effective_to":"","status":"ok","recorded_at":"2026-12-10T03:58:15.2393583Z"}
+{"carrier":"Comox Pacific Express","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":71.4,"effective_from":"2026-12-09","effective_to":"","status":"ok","recorded_at":"2026-12-10T03:58:15.2393583Z"}
+{"carrier":"Overland West Freight Lines","service":"LTL, under 10,000 lb","segment":"ltl","percent":58.4,"effective_from":"2026-12-09","effective_to":"","status":"ok","recorded_at":"2026-12-10T03:58:15.2393583Z"}
+{"carrier":"Overland West Freight Lines","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":86.2,"effective_from":"2026-12-09","effective_to":"","status":"ok","recorded_at":"2026-12-10T03:58:15.2393583Z"}
