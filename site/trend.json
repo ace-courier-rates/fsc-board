@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:17:44.7742345Z",
+  "generated_at": "2026-12-16T06:22:20.6593796Z",
   "interval": "weekly",
   "window": {
     "from": "2025-12-16",
@@ -372,7 +372,7 @@
     },
     {
       "date": "2026-12-15",
-      "diesel": 218.7,
+      "diesel": 217.1,
       "cities": 7,
       "ace_bc": 39.8,
       "ace_coverage": "7/7"
@@ -1134,7 +1134,7 @@
     },
     {
       "date": "2026-12-15",
-      "diesel": 218.7,
+      "diesel": 217.1,
       "cities": 7
     }
   ],
