@@ -352,6 +352,13 @@
       "ab": null,
       "confirmed_through": "2026-12-22",
       "source": "https://www.acecourier.ca/faq/"
+    },
+    {
+      "effective": "2026-12-22",
+      "bc": 36.4,
+      "ab": null,
+      "confirmed_through": "2026-12-23",
+      "source": "https://www.acecourier.ca/faq/"
     }
   ]
 }
