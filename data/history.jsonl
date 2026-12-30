@@ -415,3 +415,7 @@
 {"carrier":"Overland West Freight Lines","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":76.7,"effective_from":"2026-12-29","effective_to":"","status":"ok","recorded_at":"2026-12-29T14:17:29.7164433Z"}
 {"carrier":"Steele's Transfer","service":"LTL, under 10,000 lb","segment":"ltl","percent":43.1,"effective_from":"2026-12-28","effective_to":"","status":"ok","recorded_at":"2026-12-29T14:17:29.7164433Z"}
 {"carrier":"Steele's Transfer","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":82.0,"effective_from":"2026-12-28","effective_to":"","status":"ok","recorded_at":"2026-12-29T14:17:29.7164433Z"}
+{"carrier":"Comox Pacific Express","service":"LTL, under 10,000 lb","segment":"ltl","percent":51.9,"effective_from":"2026-12-30","effective_to":"","status":"ok","recorded_at":"2026-12-30T14:17:31.0770026Z"}
+{"carrier":"Comox Pacific Express","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":61.9,"effective_from":"2026-12-30","effective_to":"","status":"ok","recorded_at":"2026-12-30T14:17:31.0770026Z"}
+{"carrier":"Overland West Freight Lines","service":"LTL, under 10,000 lb","segment":"ltl","percent":48.9,"effective_from":"2026-12-30","effective_to":"","status":"ok","recorded_at":"2026-12-30T14:17:31.0770026Z"}
+{"carrier":"Overland West Freight Lines","service":"Truckload, 10,000 lb and over","segment":"ltl","percent":76.7,"effective_from":"2026-12-30","effective_to":"","status":"ok","recorded_at":"2026-12-30T14:17:31.0770026Z"}
