@@ -1,18 +1,11 @@
 {
-  "generated_at": "2026-12-30T20:05:36.3128501Z",
+  "generated_at": "2026-12-31T14:17:36.2022343Z",
   "interval": "weekly",
   "window": {
-    "from": "2025-12-30",
-    "to": "2026-12-30"
+    "from": "2026-01-06",
+    "to": "2026-12-31"
   },
   "points": [
-    {
-      "date": "2025-12-30",
-      "diesel": 149.5,
-      "cities": 7,
-      "ace_bc": 24.0,
-      "ace_coverage": "7/7"
-    },
     {
       "date": "2026-01-06",
       "diesel": 149.4,
@@ -626,14 +619,14 @@
     },
     {
       "from": "2026-12-23",
-      "to": "2026-12-30",
+      "to": "2026-12-31",
       "bc": 36.4
     }
   ],
   "correlation": {
-    "r": 0.94,
-    "n": 53,
-    "from": "2025-12-30",
+    "r": 0.93,
+    "n": 52,
+    "from": "2026-01-06",
     "basis": "ACE's average BC surcharge vs the same week's BC diesel price, over weeks with ACE's rate on record for at least four days"
   },
   "diesel_all": [
